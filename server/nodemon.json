@@ -1,0 +1,14 @@
+{
+  "ext": "js,mjs,cjs",
+  "ignore": [
+    "data/*",
+    "data/**",
+    "public/uploads/*",
+    "public/uploads/**",
+    "*.json",
+    "*.tmp",
+    ".env",
+    ".env.*",
+    "node_modules/*"
+  ]
+}
