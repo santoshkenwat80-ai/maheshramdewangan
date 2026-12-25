@@ -230,7 +230,7 @@ async function createServer() {
       res.json({
         status: "ok",
         service: "Maheshram Dewangan & Bros. MERN Backend API",
-        frontend: process.env.CLIENT_URL || "http://localhost:5173",
+        frontend: process.env.CLIENT_URL || "https://maheshramdewangan.vercel.app",
       });
     });
   }
